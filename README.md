@@ -20,19 +20,19 @@ My WakaTime stats:
 <!--START_SECTION:waka-->
 
 ```txt
-From: 23 May 2023 - To: 27 November 2026
+From: 23 May 2023 - To: 28 November 2026
 
-Total Time: 2,400 hrs 12 mins
+Total Time: 2,405 hrs 57 mins
 
-Astro                721 hrs 50 mins       ███████▓░░░░░░░░░░░░░░░░░   30.07 %
-TypeScript           697 hrs 26 mins       ███████▒░░░░░░░░░░░░░░░░░   29.06 %
-Other                219 hrs 26 mins       ██▒░░░░░░░░░░░░░░░░░░░░░░   09.14 %
-PHP                  207 hrs 5 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.63 %
-JavaScript           145 hrs 36 mins       █▓░░░░░░░░░░░░░░░░░░░░░░░   06.07 %
-JSON                 125 hrs 10 mins       █▒░░░░░░░░░░░░░░░░░░░░░░░   05.22 %
-CSS                  99 hrs 54 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.16 %
-HTML                 76 hrs 43 mins        ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.20 %
-Markdown             23 hrs 48 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.99 %
+Astro                722 hrs 9 mins        ███████▓░░░░░░░░░░░░░░░░░   30.02 %
+TypeScript           698 hrs 29 mins       ███████▒░░░░░░░░░░░░░░░░░   29.03 %
+Other                220 hrs 55 mins       ██▒░░░░░░░░░░░░░░░░░░░░░░   09.18 %
+PHP                  208 hrs 35 mins       ██▒░░░░░░░░░░░░░░░░░░░░░░   08.67 %
+JavaScript           145 hrs 37 mins       █▓░░░░░░░░░░░░░░░░░░░░░░░   06.05 %
+JSON                 125 hrs 38 mins       █▒░░░░░░░░░░░░░░░░░░░░░░░   05.22 %
+CSS                  99 hrs 54 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.15 %
+HTML                 77 hrs 21 mins        ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.22 %
+Markdown             23 hrs 56 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.99 %
 Twig                 12 hrs 32 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.52 %
 ```
 
